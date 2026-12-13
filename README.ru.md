@@ -24,7 +24,16 @@
 5. Запустите Sky оттуда.
 6. Тибик появится в палитре модов Canvas, как только Sky запустится.
 
-## <img src="assets/windows.svg" alt="" height="18"> Быстрый старт - Windows
+## <img src="assets/windows.svg" alt="" height="18"> Windows / PC
+
+<p align="center">
+  <img src="assets/windows-unavailable.ru.svg" alt="Windows временно недоступен" width="720">
+</p>
+
+Tibik для Windows временно недоступен. Инструкции по установке ниже оставлены только для справки.
+
+<details>
+<summary><b>Прежние шаги установки (только для справки)</b></summary>
 
 Нужен Sky из Steam. На ПК Sky есть только для Windows.
 
@@ -89,6 +98,8 @@ Sky. Так мод и попадает в игру.
 
 6. Запустите Sky из Steam, как обычно.
 7. Тибик появится, как только вы окажетесь в игре.
+
+</details>
 
 </details>
 

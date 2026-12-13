@@ -24,7 +24,16 @@ A quality-of-life mod for Sky: CotL on Android and Windows. It automates the rep
 5. Launch Sky from there.
 6. Tibik appears in Canvas's mod palette once Sky is running.
 
-## <img src="assets/windows.svg" alt="" height="18"> Quick start - Windows
+## <img src="assets/windows.svg" alt="" height="18"> Windows / PC
+
+<p align="center">
+  <img src="assets/windows-unavailable.en.svg" alt="Windows temporarily unavailable" width="720">
+</p>
+
+Windows support is temporarily unavailable. The installation steps below are kept for reference only.
+
+<details>
+<summary><b>Previous installation steps (for reference only)</b></summary>
 
 You need Sky from Steam. Sky on PC is Windows only.
 
@@ -89,6 +98,8 @@ Use this if you would rather not run another app.
 
 6. Start Sky from Steam, the way you always do.
 7. Tibik appears once you are in the game.
+
+</details>
 
 </details>
 

@@ -24,7 +24,16 @@ Tibik（libtibik）是一款适用于 Android 版和 Windows 版《光·遇》�
 5. 从那里启动《光·遇》。
 6. 《光·遇》运行后，Tibik 会出现在 Canvas 的模组面板中。
 
-## <img src="assets/windows.svg" alt="" height="18"> 快速开始 - Windows
+## <img src="assets/windows.svg" alt="" height="18"> Windows / PC
+
+<p align="center">
+  <img src="assets/windows-unavailable.zh_CN.svg" alt="Windows 暂时不可用" width="720">
+</p>
+
+Tibik 的 Windows 版本暂时不可用。以下安装步骤仅供参考。
+
+<details>
+<summary><b>以前的安装步骤（仅供参考）</b></summary>
 
 你需要 Steam 上的《光·遇》。电脑版《光·遇》只有 Windows 版。
 
@@ -85,6 +94,8 @@ Tibik Launcher 会帮你把模组放进去，以后也能帮你取出来。
 
 6. 像平常一样从 Steam 启动《光·遇》。
 7. 进入游戏后，Tibik 就会出现。
+
+</details>
 
 </details>
 

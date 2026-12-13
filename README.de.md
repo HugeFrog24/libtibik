@@ -24,7 +24,16 @@ Tibik (libtibik) ist eine Quality-of-Life-Mod für Sky: Children of the Light (S
 5. Starte Sky von dort.
 6. Sobald Sky läuft, erscheint Tibik in der Mod-Palette von Canvas.
 
-## <img src="assets/windows.svg" alt="" height="18"> Schnellstart - Windows
+## <img src="assets/windows.svg" alt="" height="18"> Windows / PC
+
+<p align="center">
+  <img src="assets/windows-unavailable.de.svg" alt="Windows vorübergehend nicht verfügbar" width="720">
+</p>
+
+Tibik für Windows ist vorübergehend nicht verfügbar. Die Installationsschritte unten dienen nur noch als Referenz.
+
+<details>
+<summary><b>Frühere Installationsschritte (nur zur Orientierung)</b></summary>
 
 Du brauchst Sky von Steam. Sky auf dem PC gibt es nur für Windows.
 
@@ -91,6 +100,8 @@ Nimm das, wenn du keine zweite App starten möchtest.
 
 6. Starte Sky über Steam, so wie immer.
 7. Tibik erscheint, sobald du im Spiel bist.
+
+</details>
 
 </details>
 

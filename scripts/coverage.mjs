@@ -10,6 +10,7 @@ const isContentKey = (k) => !k.startsWith("_");
 const FLAGS = {
   en: "🇺🇸",
   de: "🇩🇪",
+  id: "🇮🇩",
   ru: "🇷🇺",
   ka: "🇬🇪",
   vi: "🇻🇳",
@@ -21,13 +22,15 @@ function translatorCell(data) {
   const raw =
     typeof data._meta_translator === "string" ? data._meta_translator : "";
   const names = raw
-    .split("|")
+    .split(/[|,]/)
     .map((s) => s.trim())
     .filter(Boolean);
   if (names.length === 0) return "-";
   const url =
     typeof data._meta_translatorUrl === "string" ? data._meta_translatorUrl : "";
-  return names.length === 1 && url ? `[${names[0]}](${url})` : names.join(", ");
+  return url
+    ? [`[${names[0]}](${url})`, ...names.slice(1)].join(", ")
+    : names.join(", ");
 }
 
 function loadJson(path) {
@@ -52,7 +55,12 @@ const rows = readdirSync(STRINGS)
       const v = data[k];
       return typeof v === "string" && v.trim() !== "";
     }).length;
-    const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+    const pct =
+      total === 0
+        ? 0
+        : done === total
+          ? 100
+          : Math.min(99, Math.round((done / total) * 100));
     const displayName =
       typeof data._meta_displayName === "string" ? data._meta_displayName : code;
     const flag = FLAGS[code] ?? "";

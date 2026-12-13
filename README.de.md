@@ -128,13 +128,14 @@ weg soll.
 <!-- coverage:start -->
 | Sprache | Fortschritt | Übersetzer |
 | --- | --- | --- |
-| 🇺🇸 English | 100% (1719/1719) | [HugeFrog24](https://github.com/HugeFrog24) |
-| 🇻🇳 Tieng Viet | 100% (1719/1719) | [HugeFrog24](https://github.com/HugeFrog24) |
-| 🇧🇷 Português (Brasil) | 99% (1706/1719) | Zixzto |
-| 🇨🇳 简体中文 | 98% (1693/1719) | ciyun415, zzj123 |
-| 🇩🇪 Deutsch | 95% (1636/1719) | [HugeFrog24](https://github.com/HugeFrog24) |
-| 🇷🇺 Русский | 95% (1636/1719) | [HugeFrog24](https://github.com/HugeFrog24) |
-| 🇬🇪 ქართული | 93% (1595/1719) | [HugeFrog24](https://github.com/HugeFrog24) |
+| 🇺🇸 English | 100% (1665/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
+| 🇮🇩 Bahasa Indonesia | 99% (1664/1665) | - |
+| 🇧🇷 Português (Brasil) | 99% (1658/1665) | Zixzto |
+| 🇻🇳 Tiếng Việt | 99% (1664/1665) | [vulogah](https://github.com/vulogah), HugeFrog24 |
+| 🇨🇳 简体中文 | 98% (1632/1665) | ciyun415, zzj123 |
+| 🇩🇪 Deutsch | 95% (1575/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
+| 🇷🇺 Русский | 95% (1575/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
+| 🇬🇪 ქართული | 92% (1534/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
 <!-- coverage:end -->
 
 **So wechselst du die Sprache:**<br>

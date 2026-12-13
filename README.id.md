@@ -158,7 +158,7 @@ Baru pertama kali membuat pull request? Lihat [panduan](https://docs.github.com/
 
 | Status | Fitur | Fungsi |
 | --- | --- | --- |
-| ⏳ | Aksi pertemanan dengan orang asing | Tawarkan pelukan, tos, dan aksi pertemanan lainnya kepada pemain yang belum menjadi teman Anda. Dengan teman yang sudah ada, semua ini sudah berfungsi |
+| ⏳ | - | - |
 
 ## Bug dan saran
 

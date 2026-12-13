@@ -159,7 +159,7 @@ Nunca fez um pull request? Veja o [guia](https://docs.github.com/pt/pull-request
 
 | Status | Recurso | O que faz |
 | --- | --- | --- |
-| ⏳ | Ações de amizade com desconhecidos | Ofereça abraços, toca aí e outras ações de amizade a jogadores que ainda não são seus amigos. Isso já funciona com quem já é seu amigo. |
+| ⏳ | - | - |
 
 ## Bugs e sugestões
 

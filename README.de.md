@@ -161,7 +161,7 @@ Neu bei Pull Requests? Sieh dir GitHubs [Anleitung](https://docs.github.com/de/p
 
 | Status | Funktion | Beschreibung |
 | --- | --- | --- |
-| ⏳ | Freundschaftsaktionen mit Fremden | Biete Umarmungen, High Fives und andere Freundschaftsaktionen auch Spielern an, mit denen du nicht befreundet bist. Mit bestehenden Freunden funktionieren sie bereits |
+| ⏳ | - | - |
 
 ## Fehler und Vorschläge
 

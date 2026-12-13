@@ -28,6 +28,7 @@
   "observation.stale":                                 "Dữ liệu quan sát cuối cùng đã cũ. Trạng thái hiện tại chưa được xác nhận.",
   "observation.audio_paused":                          "Điều kiện âm thanh đang tạm dừng xử lý nhạc.",
   "observation.lifecycle":                             "Chưa đủ bằng chứng về quyền sở hữu thế giới, phiên hoặc vòng đời cho quan sát này.",
+  "observation.session_unavailable":                    "Đang chờ phiên tài khoản Sky được xác minh trước khi đọc dữ liệu quan sát này.",
   "nearby.section":                                    "Người dùng Tibik ở gần",
   "nearby.off":                                        "Tắt",
   "nearby.anonymous":                                  "Ẩn danh",

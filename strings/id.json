@@ -26,6 +26,7 @@
   "observation.stale":                                 "Hasil pengamatan terakhir sudah kedaluwarsa. Status saat ini belum terkonfirmasi.",
   "observation.audio_paused":                          "Pemrosesan musik dijeda oleh gerbang audio.",
   "observation.lifecycle":                             "Bukti kepemilikan dunia, sesi, atau siklus hidup saat ini tidak cukup untuk pengamatan ini.",
+  "observation.session_unavailable":                    "Menunggu sesi akun Sky yang terverifikasi sebelum membaca pengamatan ini.",
   "nearby.section":                                    "Pengguna Tibik di sekitar",
   "nearby.off":                                        "Mati",
   "nearby.anonymous":                                  "Anonim",

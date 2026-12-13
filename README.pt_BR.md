@@ -138,10 +138,10 @@ o carregador por completo.
 | Idioma | Cobertura | Tradutor |
 | --- | --- | --- |
 | 🇺🇸 English | 100% (1665/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
-| 🇮🇩 Bahasa Indonesia | 99% (1664/1665) | - |
-| 🇧🇷 Português (Brasil) | 99% (1658/1665) | Zixzto |
-| 🇻🇳 Tiếng Việt | 99% (1664/1665) | [vulogah](https://github.com/vulogah), HugeFrog24 |
-| 🇨🇳 简体中文 | 98% (1632/1665) | ciyun415, zzj123 |
+| 🇮🇩 Bahasa Indonesia | 100% (1665/1665) | - |
+| 🇧🇷 Português (Brasil) | 100% (1665/1665) | Zixzto |
+| 🇻🇳 Tiếng Việt | 100% (1665/1665) | [vulogah](https://github.com/vulogah), HugeFrog24 |
+| 🇨🇳 简体中文 | 100% (1665/1665) | ciyun415, zzj123 |
 | 🇩🇪 Deutsch | 95% (1575/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
 | 🇷🇺 Русский | 95% (1575/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
 | 🇬🇪 ქართული | 92% (1534/1665) | [HugeFrog24](https://github.com/HugeFrog24) |
